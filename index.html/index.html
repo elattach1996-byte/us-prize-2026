@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get $50 Sezzle Bonus - Limited Time</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #6B46C1;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            max-width: 400px;
+            margin: 40px auto;
+            padding: 35px 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .logo {
+            width: 80px;
+            margin-bottom: 15px;
+        }
+        h1 { color: #2D3748; font-size: 26px; margin: 10px 0; }
+        .bonus {
+            background: #EDFDF3;
+            color: #0E9F6E;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 18px;
+            margin: 20px 0;
+        }
+        p { color: #4A5568; line-height: 1.6; }
+        .btn {
+            background: #6B46C1;
+            color: white;
+            padding: 18px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            display: block;
+            margin-top: 25px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+        .btn:hover { background: #553C9A; }
+        .steps { text-align: left; font-size: 14px; margin-top: 25px; background: #F7FAFC; padding: 15px; border-radius: 10px;}
+        .disclaimer { font-size: 11px; color: #888; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="https://i.imgur.com/8QfZ8aL.png" alt="Sezzle" class="logo">
+        <h1>Claim Your $50 Sezzle Bonus!</h1>
+        <div class="bonus">Limited Time Offer for New US Users</div>
+        
+        <p>Sezzle lets you <b>Buy Now, Pay Later</b> with 0% interest at thousands of stores. Sign up today and get a $50 bonus to spend!</p>
+        
+        <div class="steps">
+            <p><b>How to claim:</b></p>
+            <p>1. Tap "Claim Bonus Now" below</p>
+            <p>2. Complete quick signup with iPhone</p>
+            <p>3. Get $50 added to your account instantly</p>
+        </div>
+
+        <button class="btn" onclick="call_locker()">Claim Bonus Now</button>
+        <p class="disclaimer">*New Sezzle users only. iOS & US residents. Terms apply.</p>
+    </div>
+
+    <!-- كود اللوكر ديالك بالـ ID الصحيح -->
+    <script type="text/javascript">
+        var ogads_locker_id = "grj47d"; 
+    </script>
+    <script type="text/javascript" src="https://ogads.com/assets/js/locker.js"></script>
+    
+    <script>
+        function call_locker() {
+            if(typeof og_load === 'function') {
+                og_load();
+            } else {
+                alert('Error loading. Please refresh the page.');
+            }
+        }
+    </script>
+</body>
+</html>
